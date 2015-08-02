@@ -2,6 +2,8 @@ PseudoRouter - is an Open Source [OpenWRT](https://openwrt.org/)-based firmware 
 
 For the full features list and current state - see [[Current state|Current-state]].
 
+[[Hardware requirements|Hardware-requirements]].
+
 [[Download]] a binary image release.
 
 [[Flashing]] instruction.
