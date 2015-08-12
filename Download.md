@@ -1,5 +1,9 @@
 # All available [releases are here](/asiadigitalprivacy/pseudorouter/releases)
 
+### SHA256 checksum checking:
+
+    sha256sum -c SHA256SUMS
+
 ### GPG signature checking:
 
     gpg2 --keyserver keys.gnupg.net --recv-keys 8D6B8CEC6B4B8F71
