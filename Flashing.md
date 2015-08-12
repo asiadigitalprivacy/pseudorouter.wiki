@@ -1,4 +1,4 @@
-[[Download|Download]] a released binary image first.
+[[Download|Download]] a released binary image or [[Build|Building]] your own first.
 
 Then put your SD card in a Linux computer cardreader and run these commands (replace "0.1" with the actual version you have downloaded):
 
