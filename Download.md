@@ -1,4 +1,4 @@
-All available [releases are here](/asiadigitalprivacy/pseudorouter/releases)
+# All available [releases are here](/asiadigitalprivacy/pseudorouter/releases)
 
 ### GPG signature checking:
 
