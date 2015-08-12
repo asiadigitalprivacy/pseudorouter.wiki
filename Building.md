@@ -17,7 +17,7 @@ For other OSes - see the project site.
 
 ### Preparing
 
-This step will download the docker building image and run it. The builder will download the PR needed repositories and get them ready:
+This step will download the docker building image (Dockerfile is in the project git repo) and run it. The builder will download the PR needed repositories and get them ready:
 
     BDIR="$HOME/pr"
     mkdir $BDIR
