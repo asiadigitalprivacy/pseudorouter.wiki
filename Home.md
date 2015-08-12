@@ -6,4 +6,6 @@ For the full features list and current state - see [[Current state|Current-state
 
 [[Download]] a binary image release.
 
+Binary image [[building|Building]] from source.
+
 [[Flashing]] instruction.
