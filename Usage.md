@@ -1,15 +1,18 @@
-This page describes how to use Raspberry Pi with PseudoRouter firmware.
+To use Raspberry Pi with PseudoRouter firmware it's supposed that a [[recommended WiFi dongle|Hardware-requirements]] is already plugged into your device and [[PR image|Download]] is [[flashed|Flashing]] to your SD card.
 
-* WiFi AP settings
-* Ethernet settings
-* Web access
-* Telnet access
-* SSH access
-* Setup
-* Modes
- * Tor mode
- * Direct mode
-* Network ports
+* Connecting to PseudoRouter
+ * [[WiFi]]
+ * [[Ethernet]]
+
+* Internet access modes
+ * [[Tor mode]] (default)
+ * [[Direct mode]]
+
+* Configuring PseudoRouter
+ * [[Web interface]]
+ * [[Telnet]]
+ * [[SSH]]
+
 * Advanced
  * [[Software install]]
- * Expert mode
+ * [[Network services]]
