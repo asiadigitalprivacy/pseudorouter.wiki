@@ -9,3 +9,5 @@ For the full features list and current state - see [[Current state|Current-state
 Binary image [[building|Building]] from source.
 
 [[Flashing]] instruction.
+
+And finally, how you can [[use PseudoRouter|Usage]].
